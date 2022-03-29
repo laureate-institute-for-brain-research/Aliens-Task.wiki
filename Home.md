@@ -13,7 +13,7 @@
 
 ## Installation
 1. Install [PsychoPy3](https://www.psychopy.org/download.html)
-2. Download [repo](https://github.com/laureate-institute-for-brain-research/Heartbeat-Counting-Task/archive/refs/heads/main.zip)
+2. Download [repo](https://github.com/laureate-institute-for-brain-research/Aliens-Task/archive/refs/heads/main.zip)
    or clone repo by:
 
    `$ git clone https://github.com/laureate-institute-for-brain-research/Alients-Task.git`
@@ -23,7 +23,7 @@ This tasks uses parallel port to send event codes to an an acquisition device li
 However, the package needs to verify the location of where this DLL file is located.
 
 *If you don't have a parallel port, ignore this step*
-1. Enable parallel port by editing the **JustALiens.params** file and edit the signal_parallel line to this: `signal_parallel True` 
+1. Enable parallel port by editing the **JustAliens.params** file and edit the signal_parallel line to this: `signal_parallel True` 
 1. Locate the path of the downloaded repo e.g. `C:\Users\username\Downloads\Aliens-Task-main`
 2. Edit line 52 in the **StimToolLib.py** file so that the location points to the *inputx64.dll* file
 
